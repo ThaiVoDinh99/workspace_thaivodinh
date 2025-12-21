@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/setting.dir/main.cpp.o -o setting 
