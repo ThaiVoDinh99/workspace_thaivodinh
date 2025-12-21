@@ -1,5 +1,8 @@
-# Muc luc
+# Table of contents
 - [install](#install)
+- [add_dependencies](#add_dependencies)
 
 ## install
-Noi dung gioi thieuP
+- CMAKE_INSTALL_PREFIX
+
+## add_dependencies
