@@ -17,4 +17,17 @@
 
 ## add_dependencies
 
+## file
+Handle with files based on file system
+
+## set()
+Handle with normal, cache, environment variables
+
+Create list separated by ;
+
+## list()
+Provide operations with list
+
+Create list = set()
+
 ## yocto build
